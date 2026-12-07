@@ -11,7 +11,7 @@ offset = 20
 imgSize = 300
 counter = 0
 
-labels = ["hello","thank you"]
+labels = ["Hello","Thank you", "Wait", "Yes"]
 
 
 while True:

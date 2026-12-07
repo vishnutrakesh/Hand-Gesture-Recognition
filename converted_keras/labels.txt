@@ -1,2 +1,4 @@
-0 hello
-1 thank you
+0 Hello
+1 Thank you
+2 Wait
+3 Yes
